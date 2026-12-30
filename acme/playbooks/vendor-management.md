@@ -15,3 +15,4 @@
 - Track performance metrics and SLAs.
 - Maintain a log of issues and resolutions.
 - Vik testing ongoing items
+- Track changes to this playbook in Git and explain each update in the commit message.
