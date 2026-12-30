@@ -14,3 +14,4 @@
 - Schedule quarterly business reviews.
 - Track performance metrics and SLAs.
 - Maintain a log of issues and resolutions.
+- Track changes to this playbook in Git and explain each update in the commit message.
